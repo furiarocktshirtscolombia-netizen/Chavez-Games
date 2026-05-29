@@ -1,0 +1,6 @@
+{
+  "name": "Chrono Voyage",
+  "description": "Retro 8-bit educational game MVP to learn French Passé Composé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

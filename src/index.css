@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-bg: #F8FAFC;
+  --color-card: #FFFFFF;
+  --color-text: #1F2937;
+  --color-primary: #4ECDC4;
+  --color-secondary: #FFE66D;
+  --color-success: #6EEB83;
+  --color-error: #FF6B6B;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+}
+
+/* Pixel Art utilities */
+.pixel-borders {
+  box-shadow: 
+    -4px 0 0 0 black,
+    4px 0 0 0 black,
+    0 -4px 0 0 black,
+    0 4px 0 0 black;
+}
+
+.pixel-text {
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
